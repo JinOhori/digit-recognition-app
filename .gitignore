@@ -1,0 +1,11 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
+
+# Never commit credentials. Keep digit_model.pkl: the deployed app needs it.
+.streamlit/secrets.toml
+.env

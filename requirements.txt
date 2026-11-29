@@ -1,0 +1,7 @@
+# Versions are pinned so the cloud matches the model's training environment.
+streamlit==1.66.0
+streamlit-drawable-canvas==0.13.0
+numpy==1.26.4
+Pillow==10.4.0
+joblib==1.4.2
+scikit-learn==1.6.1
